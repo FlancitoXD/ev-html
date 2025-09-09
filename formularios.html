@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="">
+
+<head>
+  <meta charset="utf-8">
+  <title></title>
+</head>
+
+<body>
+  <header>
+    <h1>contacto con el club</h1>
+    <div><a href="https://www.instagram.com/e.m.v_cipolletti?igsh=MW5mbHQ2OGhvZ2hiNg=="><img src="./img/emvc.jpeg"
+          width="150px" alt="emvc"></div></a>
+  </header>
+  <main>
+    <form action="destino.js" method="post">
+      <fieldset>
+        <legend>Datos personales</legend>
+        <div><label for="nombre">ingrese su nombre y apellido</label>
+          <input type="text" name="nombre" id="nombre" required>
+        </div>
+        <div><label for="email">ingrese su email</label>
+        <input type="email" name="email" id="email" required>
+      </div>
+        <div><label for="dni">ingrese su DNI</label> 
+        <input type="number" name="dni" id="dni" min="0" required>
+      </div>
+        <div>
+          <label for="nacimiento">ingrese su fecha de nacimiento</label>
+          <input type="date" name="nacimiento" id="nacimiento">
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>preferencias del club</legend>
+        <div>
+          <h3>¿socio?</h3>
+          <label for="socio">si</label>
+          <input type="radio" name="socio" id="socio">
+          <label for="socio1">no</label>
+          <input type="radio" name="socio" id="socio1">
+        </div>
+        <div>
+          <h3>¿Deporte de eleccion?</h3>
+          <label for="depo">voley</label>
+          <input type="radio" name="depo" id="depo">
+          <label for="depo1">basquet</label>
+          <input type="radio" name="depo" id="depo1">
+          <label for="depo2">natacion</label>
+          <input type="radio" name="depo" id="depo2">
+          <label for="depo3">pelota paleta</label>
+          <input type="radio" name="depo" id="depo3">
+          <label for="depo4">patin</label>
+          <input type="radio" name="depo" id="depo4">
+        </div>
+        <div>
+          <h3>cantidad de mienbros de la familia</h3>
+          <label for="familia">¿De cuantas personas esta formada su familia?</label>
+          <input type="number" name="familia" id="familia" min="1" max="5">
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>comentario</legend>
+        <label for="comentario">deje un comentario para el club</label>
+        <div> <textarea name="comentario" id="comentario"></textarea></div>
+      </fieldset>
+      <button type="submit">enviar</button>
+    </form>
+  </main>
+
+</body>
+
+</html>
